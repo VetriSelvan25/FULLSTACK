@@ -1,0 +1,173 @@
+<script>
+
+    // Task 1
+     console.log("Task 1")
+    var studentName = "Arun";
+    console.log("Student Name : ",studentName);
+
+    let score = 50;
+    console.log("Score before Reassigning: ",score);
+    score = 70
+    console.log("Score after Reassigning: ",score);
+    
+    const course = "Javascript";
+    console.log("Course Name : ",course);
+ // course = "Python";
+//  console.log("Course name after reassigning to a const variable : ",course);
+    
+    //Task 2
+     console.log("Task 2")
+    const checkScope=()=>{
+        if(true){
+            var first = 10;
+            let second =20;
+            const third =30;
+        }
+        console.log(first)
+        //console.log(second)
+       // console.log(third)
+    }
+    checkScope()
+
+    //Task 3
+    console.log("Task 3")
+    let marks =80;
+    const showMarks=()=>{
+        let marks=90;
+        console.log("Marks inside the function : ",marks);
+    }
+    showMarks()
+    console.log("marks outside the function : ",marks);
+
+    // Task 4
+     console.log("Task 4")
+    let Mark =90
+    if(Mark>50){
+        let status ="Pass"
+        console.log(status)
+    }
+    else{
+       let status="Fail"
+       console.log(status)
+    }
+    
+
+    // Task 5
+    console.log("Task 5")
+    let age =18
+    const checkAge=()=>{
+        if(age<18){
+            console.log("Not Eligible")
+            return ;
+        }
+        console.log("Eligible")
+    }
+    checkAge()
+
+    // Task6
+   // Task 6
+console.log("Task 6");
+
+const createCounter = () => {
+    let count = 10;
+
+    const counter = () => {
+        count++;
+        console.log(count);
+    };
+
+    return counter;
+};
+
+const firstCounter = createCounter();
+const secondCounter = createCounter();
+
+firstCounter();
+firstCounter();
+secondCounter();
+firstCounter();
+
+// Task 7
+console.log("Task 7");
+let total =100
+console.log(++total)
+console.log(total)
+console.log(total++)
+
+// Task 8
+console.log("Task 8")
+let result=true + 10
+console.log(result)
+console.log(typeof (result))
+result +="Ten"
+console.log(result)
+console.log(typeof result);
+
+// Task 9
+console.log("Task 9")
+let enteredPin = "1234";
+let savedPin =1234;
+console.log(enteredPin == savedPin)
+console.log(enteredPin === savedPin)
+console.log(Number(enteredPin)===savedPin)
+
+// Task 10
+console.log("Task 10")
+let value = null;
+if(!value){
+    console.log("Value is falsy")
+}
+else{
+    console.log("Value is truthy")
+}
+value = 0;
+if(!value){
+    console.log("Value is falsy")
+}
+else{
+    console.log("Value is truthy")
+}
+value = "";
+if(!value){
+    console.log("Value is falsy")
+}
+else{
+    console.log("Value is truthy")
+}
+value = "Javascript";
+if(!value){
+    console.log("Value is falsy")
+}
+else{
+    console.log("Value is truthy")
+}
+value = null
+if(value===null){
+    console.log("Value is null")
+}
+else{
+    console.log("Value is not null")
+}
+value = 0
+if(value===null){
+    console.log("Value is null")
+}
+else{
+    console.log("Value is not null")
+}
+value = ""
+if(value===null){
+    console.log("Value is null")
+}
+else{
+    console.log("Value is not null")
+}
+value = "Javascript"
+if(value===null){
+    console.log("Value is null")
+}
+else{
+    console.log("Value is not null")
+}
+
+</script>
