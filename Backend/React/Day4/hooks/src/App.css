@@ -1,0 +1,10 @@
+a {
+  text-decoration: none;
+  margin: 10px;
+  color: black;
+}
+
+a.active {
+  color: blue;
+  font-weight: bold;
+}
