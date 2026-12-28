@@ -6,7 +6,7 @@ const App = () => {
   const [userData, setUserData] = useState({
     userName: "",
     userEmail: "",
-    userPassword: ""
+    userAge: ""
   })
 
   const handleChange = (e) => {
@@ -18,7 +18,7 @@ const App = () => {
 
   return (
     <div>
-      <h2>User Registration</h2>
+      <h2>User Details</h2>
 
       <input
         type="text"
@@ -41,18 +41,17 @@ const App = () => {
       <br /><br />
 
       <input
-        type="password"
-        name="userPassword"
-        placeholder="Enter Password"
-        value={userData.userPassword}
+        type="number"
+        name="userAge"
+        placeholder="Enter Age"
+        value={userData.userAge}
         onChange={handleChange}
       />
 
-      <h3>User Data:</h3>
-
+      <h3>User Details:</h3>
       <p>Name: {userData.userName}</p>
       <p>Email: {userData.userEmail}</p>
-      <p>Password: {userData.userPassword}</p>
+      <p>Age: {userData.userAge}</p>
 
     </div>
   )
